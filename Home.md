@@ -278,6 +278,8 @@ Click Submit Button
     |
 Account Created 
 
+![image](https://github.com/user-attachments/assets/e199a5c6-c544-4138-b920-789827f17fd3)
+
 
 
 ## **Delete Account Process**
@@ -294,7 +296,7 @@ Account Deleted
 
 ## **Edit Account Process**
 
-```plaintext
+
 Open Webpage
     |
 Go to Accounts Page
