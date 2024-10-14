@@ -61,7 +61,7 @@ This decision to develop a web-based system ensures that users can manage their 
 
 # **Infrastructure Architecture Design**
 
-![Infrastructure Diagram](#)  ![image](https://github.com/user-attachments/assets/c158c1e5-d0a4-439a-be67-1c03b6fd83d4)
+![Infrastructure Diagram](#)  !![image](https://github.com/user-attachments/assets/e90aa5a8-1f77-4196-9ce1-1c1a65bcc551)
 
 **Components:**
 - **Azure App Service**: Hosts the web application and API.
