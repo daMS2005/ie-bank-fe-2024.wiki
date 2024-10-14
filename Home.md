@@ -259,6 +259,10 @@ The default access level for new users is **Level 0**.
 - **Testing Approach**: Each major feature will be tested using unit and functional tests, both locally and in the cloud. Tests will focus on input validation, business logic correctness, and overall system stability.
   
 - **Tests to be Performed**: All CRUD operations for bank accounts, input validation, API integration, security measures, and failover testing.
+
+## **Data flow diagram**
+![image](https://github.com/user-attachments/assets/e199a5c6-c544-4138-b920-789827f17fd3)
+
 # **Bank Account Management Workflow**
 
 ## **Create Account Process**
@@ -277,8 +281,6 @@ Enter Account Country
 Click Submit Button
     |
 Account Created 
-
-![image](https://github.com/user-attachments/assets/e199a5c6-c544-4138-b920-789827f17fd3)
 
 
 
