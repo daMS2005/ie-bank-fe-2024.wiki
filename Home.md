@@ -185,10 +185,13 @@ In order to manage bank accounts, perform transactions, or access personalized o
 3. The user enters the username and password.
 4. The system checks that the username is unique and does not duplicate any existing registered usernames.
 5. The system requests the following required details:
-   - **Name\***
-   - **Country\***
-   - **Password\***
-   - **Email address\***
+   # **Bank Account Details Table**
+
+| **Account Name** | **Account Number** | **Account Balance** | **Account Currency** | **Country** | **Account Status** | **Actions** |
+|------------------|--------------------|---------------------|----------------------|-------------|--------------------|-------------|
+| **Name\***       | **Street\***        | **City\***           | **State\***           | **Zip code\*** | **Country\***       | **Phone number\*** |
+| **Email address\*** |                  |                     |                      |             |                    |             |
+
 6. The user enters the required information.
 7. The system validates all the information and stores it in the **User Database**.
 8. The system determines the user's access level and associates them with the correct **Country** (for international regulations).
