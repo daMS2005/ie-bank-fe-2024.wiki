@@ -259,5 +259,55 @@ The default access level for new users is **Level 0**.
 - **Testing Approach**: Each major feature will be tested using unit and functional tests, both locally and in the cloud. Tests will focus on input validation, business logic correctness, and overall system stability.
   
 - **Tests to be Performed**: All CRUD operations for bank accounts, input validation, API integration, security measures, and failover testing.
+# **Bank Account Management Workflow**
+
+## **Create Account Process**
+Open Webpage
+    |
+Go to Accounts Page
+    |
+Click on Create Account button
+    |
+Enter Account Name
+    |
+Enter Account Currency
+    |
+Enter Account Country
+    |
+Click Submit Button
+    |
+Account Created 
+
+
+
+## **Delete Account Process**
+
+```plaintext
+Open Webpage
+    |
+Go to Accounts Page
+    |
+Click on the Delete Button
+Next to Desired Account
+    |
+Account Deleted 
+
+## **Edit Account Process**
+
+```plaintext
+Open Webpage
+    |
+Go to Accounts Page
+    |
+Click on the Edit Button
+Next to Desired Account
+    |
+Enter New Value
+    |
+Click Update Button
+    |
+Account Edited 
+
+
 
 ---
