@@ -176,27 +176,51 @@ Deployment is automated through GitHub Actions, ensuring each environment receiv
 
 # **Use Case: Register Bank Account User**
 
+# **Use Case: Register User**
+
 **Summary**  
-In order to manage bank accounts, perform transactions, or access personalized or restricted banking information, a new user must register an account with a username, password, and additional details.
+In order to manage bank accounts and perform banking transactions, a new user must register with the system using basic account details.
 
 ## **Basic Flow**  
-1. The use case starts when a user indicates they want to register for a bank account.
-2. The system requests the user to enter a **username** and **password**.
-3. The user enters the username and password.
-4. The system checks that the username is unique and does not duplicate any existing registered usernames.
-5. The system requests the following required details:
-   # **Bank Account Details Table**
+1. The use case starts when a user indicates they want to register.
+2. The system requests the user to enter the following information:
+   - **Account Name**
+   - **Account Number**
+   - **Account Balance**
+   - **Account Currency**
+   - **Country**
+   - **Account Status**
+3. The user enters the required information.
+4. The system validates that the account number is unique.
+5. The system stores the information in the **Bank Account Database**.
+6. The system starts a session for the user and displays the **Bank Account Dashboard**.
 
-| **Account Name** | **Account Number** | **Account Balance** | **Account Currency** | **Country** | **Account Status** | **Actions** |
-|------------------|--------------------|---------------------|----------------------|-------------|--------------------|-------------|
-| **Name\***       | **Street\***        | **City\***           | **State\***           | **Zip code\*** | **Country\***       | **Phone number\*** |
-| **Email address\*** |                  |                     |                      |             |                    |             |
+## **Alternative Flows**  
+- **Step 4:** If the account number is not unique, the system displays an error message and prompts the user to re-enter a different account number (returns to step 2).
 
-6. The user enters the required information.
-7. The system validates all the information and stores it in the **User Database**.
-8. The system determines the user's access level and associates them with the correct **Country** (for international regulations).
-9. The system starts a login session for the user and displays a welcome message.
-10. The system displays the user's **Bank Account Dashboard**.
+## **Extension Points**  
+- None.
+
+## **Preconditions**  
+- None. Any new user can initiate the registration process.
+
+## **Postconditions**  
+- The user is successfully registered, and the bank account is stored in the system. The user can now access their account details and perform operations based on the account status.
+
+## **Business Rules**  
+- The account number must be unique across all bank accounts in the system.
+- The account status (e.g., Active, Suspended) must be specified during registration.
+
+---
+
+# **Bank Account Details Table**
+
+| **Account Name**    | **Account Number**  | **Account Balance** | **Account Currency** | **Country**  | **Account Status** | **Actions**     |
+|---------------------|---------------------|---------------------|----------------------|--------------|--------------------|-----------------|
+| John Doe            | 123456789           | $5,000              | USD                  | United States| Active              | View/Edit/Delete|
+| Jane Smith          | 987654321           | €2,500              | EUR                  | Germany      | Active              | View/Edit/Delete|
+| Daniel Mora         | 555666777           | $10,000             | USD                  | Dominican Republic | Suspended         | View/Edit/Delete|
+
 
 ## **Alternative Flows**  
 - **Step 4:** If the username is not unique, the system displays an error message and prompts the user to re-enter a unique username (returns to step 2).
