@@ -262,6 +262,9 @@ The default access level for new users is **Level 0**.
 
 ## **Data flow diagram**
 ![image](https://github.com/user-attachments/assets/e199a5c6-c544-4138-b920-789827f17fd3)
+## **Entity Relationship Diagram** 
+![image](https://github.com/user-attachments/assets/f9ab8895-5d98-4b31-9a3f-d3e86c1015d0)
+
 
 # **Bank Account Management Workflow**
 
