@@ -174,8 +174,49 @@ Deployment is automated through GitHub Actions, ensuring each environment receiv
 
 ## **Use Case and Sequential Model**
 
-### **Use Case: Register Bank Account**
-**Summary**: A user must register a new bank account by providing required fields, including a unique account number and country.
+# **Use Case: Register Bank Account User**
+
+**Summary**  
+In order to manage bank accounts, perform transactions, or access personalized or restricted banking information, a new user must register an account with a username, password, and additional details.
+
+## **Basic Flow**  
+1. The use case starts when a user indicates they want to register for a bank account.
+2. The system requests the user to enter a **username** and **password**.
+3. The user enters the username and password.
+4. The system checks that the username is unique and does not duplicate any existing registered usernames.
+5. The system requests the following required details:
+   - **Name\***
+   - **Country\***
+   - **Password\***
+   - **Email address\***
+6. The user enters the required information.
+7. The system validates all the information and stores it in the **User Database**.
+8. The system determines the user's access level and associates them with the correct **Country** (for international regulations).
+9. The system starts a login session for the user and displays a welcome message.
+10. The system displays the user's **Bank Account Dashboard**.
+
+## **Alternative Flows**  
+- **Step 4:** If the username is not unique, the system displays an error message and prompts the user to re-enter a unique username (returns to step 2).
+- **Step 5:** If the user does not enter a required field, a message is displayed, and the user is asked to complete the missing information (returns to step 4).
+
+## **Extension Points**  
+- **Register Preferences:** The system could allow the user to set preferences during or after registration (e.g., notification settings, preferred language).
+
+## **Preconditions**  
+- None. Any new user can initiate the registration process.
+
+## **Postconditions**  
+- The user is successfully registered and can now access the system to manage bank accounts and perform banking operations according to their access level.
+
+## **Business Rules**  
+- A registered user's location is determined based on the **Country** they specify during registration.
+- Access levels determine the level of access to data and services:
+  - **Level 0:** A user can access only basic account information.
+  - **Level 1:** The user can access banking operations like creating or updating accounts.
+  - **Level 2:** The user has full access to all available features, including transaction history and administrative tasks.
+
+The default access level for new users is **Level 0**.
+
   
 **Basic Flow**:
 1. User opens the bank account registration page.
